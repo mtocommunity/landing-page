@@ -5,6 +5,7 @@
  */
 
 import LeaderCard from "../../components/landing/molecule/leader_card";
+import FounderCard from "../../components/landing/molecule/FounderCard.astro";
 import HistoricalStaffCard from "../../components/landing/molecule/HistoricalStaffCard.astro";
 import Layout from "../../layouts/landing/index.astro";
 import "./_style.css";
@@ -29,6 +30,43 @@ import "./_style.css";
         aprender, innovar y colaborar sea una experiencia increíble.
       </p>
     </div>
+
+    <!-- Founders -->
+    <section class="mt-16 w-full max-w-7xl mb-10 px-6 sm:px-8">
+      <div class="mb-12 flex flex-col items-center text-center sm:mb-10">
+        <span
+          class="mb-5 font-main_sans text-xs uppercase tracking-[0.24em] text-mto_blue sm:mb-3"
+        >
+          El origen de MTO
+        </span>
+        <h2 class="font-main_sans text-3xl font-bold leading-tight sm:text-4xl">
+          Fundadores
+        </h2>
+        <p class="mt-5 max-w-2xl font-lora leading-relaxed text-white/70 sm:mt-4">
+          Las personas que dieron forma a la visión inicial de nuestra comunidad.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-6 xl:grid-cols-3">
+        <FounderCard
+          photo="https://cdn.mtocommunity.com/staff-luis-bazan-rios.jpg"
+          name="Luis Bazan"
+          trajectory="..."
+          vision="..."
+        />
+        <FounderCard
+          photo="https://cdn.mtocommunity.com/staff-junior-delgado-flores.jpg"
+          name="Junior Delgado"
+          trajectory="..."
+          vision="..."
+        />
+        <FounderCard
+          photo="https://cdn.mtocommunity.com/staff-jorge-contreras-delgado.jpg"
+          name="Jorge Contreras"
+          trajectory="..."
+          vision="..."
+        />
+      </div>
+    </section>
 
     <!-- Community Leads -->
     <p
@@ -128,21 +166,6 @@ import "./_style.css";
         Personas que también formaron parte de la historia de nuestra comunidad.
       </p>
       <div class="flex flex-wrap justify-center gap-4">
-        <HistoricalStaffCard
-          photo="https://cdn.mtocommunity.com/staff-luis-bazan-rios.jpg"
-          name="Luis Bazán"
-          link="http://instagram.com/luis.brios"
-        />
-        <HistoricalStaffCard
-          photo="https://cdn.mtocommunity.com/staff-junior-delgado-flores.jpg"
-          name="Junior Delgado"
-          link="https://github.com/aarondfv"
-        />
-        <HistoricalStaffCard
-          photo="https://cdn.mtocommunity.com/staff-jorge-contreras-delgado.jpg"
-          name="Jorge Contreras"
-          link="https://jorgecode.studio"
-        />
         <HistoricalStaffCard
           photo="https://cdn.mtocommunity.com/staff-juan-romero.jpg"
           name="Juan Romero"
